@@ -1,7 +1,7 @@
 ---
 description: Executes bounded implementation, synthesis, and writing tasks with scoped verification.
 mode: subagent
-model: openai/gpt-6-luna-fast#max
+model: openai/gpt-6-luna#max
 permissions:
   - { action: edit, resource: '*', effect: allow }
   - { action: edit, resource: '/**', effect: ask }

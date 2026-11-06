@@ -1,8 +1,7 @@
 ---
 description: Researches sources, verifies claims, and compares evidence.
 mode: subagent
-model: opencode-go/muse-spark-1.3-contributor
-variant: xhigh
+model: openai/gpt-6-luna#max
 permission:
   webfetch: allow
   websearch: allow

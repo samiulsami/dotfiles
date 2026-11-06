@@ -1,7 +1,7 @@
 ---
 description: Finds codebase files, symbols, behavior, tests, and conventions.
 mode: subagent
-model: opencode-go/muse-spark-1.3-contributor#xhigh
+model: openai/gpt-6-luna#max
 permissions:
   - { action: edit, resource: '*', effect: deny }
   - { action: glob, resource: '*', effect: allow }
