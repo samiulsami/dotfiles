@@ -136,6 +136,12 @@ hl.device({
     sensitivity = 1.0,
 })
 
+-- Hyprland can send the laptop keyboard's stale Caps Lock state on focus.
+hl.device({
+    name = "at-translated-set-2-keyboard",
+    kb_options = "caps:none",
+})
+
 -- Autostart
 hl.on("hyprland.start", function()
     hl.exec_cmd("hyprpaper")
