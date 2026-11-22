@@ -93,8 +93,6 @@
 		"playwright_*": "deny",
 		"task": {
 			"*": "deny",
-			"explore": "allow",
-			"research": "allow",
 			"grunt": "allow"
 		},
 		"bash": {
@@ -226,7 +224,7 @@
 			"disabled": true
 		},
 		"explore": {
-			"disabled": false
+			"disabled": true
 		}
 	},
 	"mcp": {
