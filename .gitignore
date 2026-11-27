@@ -2,6 +2,7 @@
 *.tmp
 *.bak
 .DS_Store
+.opencode/
 
 # Playwright MCP artifacts
 .playwright-mcp/
