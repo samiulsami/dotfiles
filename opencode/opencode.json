@@ -269,18 +269,18 @@
 	"providers": {
 		"openai": {
 			"models": {
-				"gpt-6.2-sol": { "limit": { "input": 250000 } },
-				"gpt-6.2-astra": { "limit": { "input": 250000 } },
-				"gpt-6.1-sol": { "limit": { "input": 250000 } },
-				"gpt-6.1-sol-fast": { "limit": { "input": 250000 } },
-				"gpt-6.1-sol-ultrafast": { "limit": { "input": 250000 } },
-				"gpt-6-astra": { "limit": { "input": 250000 } },
-				"gpt-6-astra-fast": { "limit": { "input": 250000 } },
-				"gpt-6-astra-ultrafast": { "limit": { "input": 250000 } },
-				"gpt-6-luna": { "limit": { "input": 250000 } },
-				"gpt-6-luna-fast": { "limit": { "input": 250000 } },
-				"gpt-5.6-luna": { "limit": { "input": 250000 } },
-				"gpt-5.6-luna-fast": { "limit": { "input": 250000 } }
+				"gpt-6.2-sol": { "limit": { "input": 200000 } },
+				"gpt-6.2-astra": { "limit": { "input": 200000 } },
+				"gpt-6.1-sol": { "limit": { "input": 200000 } },
+				"gpt-6.1-sol-fast": { "limit": { "input": 200000 } },
+				"gpt-6.1-sol-ultrafast": { "limit": { "input": 200000 } },
+				"gpt-6-astra": { "limit": { "input": 200000 } },
+				"gpt-6-astra-fast": { "limit": { "input": 200000 } },
+				"gpt-6-astra-ultrafast": { "limit": { "input": 200000 } },
+				"gpt-6-luna": { "limit": { "input": 200000 } },
+				"gpt-6-luna-fast": { "limit": { "input": 200000 } },
+				"gpt-5.6-luna": { "limit": { "input": 200000 } },
+				"gpt-5.6-luna-fast": { "limit": { "input": 200000 } }
 			}
 		}
 	}
