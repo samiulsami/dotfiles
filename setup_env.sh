@@ -113,7 +113,7 @@ sudo systemctl start docker 2>/dev/null || true
 
 echo "[$(date '+%H:%M:%S')] ==> Configuring Incus..."
 sudo usermod -aG incus-admin "$USER"
-sudo systemctl enable --now incus.socket incus.service
+sudo systemctl enable --now incus.socket
 
 echo "[$(date '+%H:%M:%S')] ==> Configuring TLP battery charge threshold..."
 if command -v tlp >/dev/null 2>&1; then
