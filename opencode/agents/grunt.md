@@ -1,7 +1,7 @@
 ---
 description: Performs bounded investigation, research, and implementation with scoped verification.
 mode: subagent
-model: openai/gpt-6-luna#max
+model: opencode-go/muse-spark-1.3-contributor#high
 permissions:
   - { action: shell, resource: '*', effect: deny }
   - { action: shell, resource: 'echo *', effect: allow }
