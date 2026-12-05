@@ -285,7 +285,7 @@
 		},
 		"opencode-go": {
 			"models": {
-				"muse-spark-1.3-contributor": { "limit": { "input": 250000 } }
+				"muse-spark-1.3-contributor": { "limit": { "input": 200000 } }
 			}
 		}
 	}
