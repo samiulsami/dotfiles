@@ -11,8 +11,8 @@
 
 ## Ownership and delegation
 
-- Do small, self-contained tasks directly. For substantial, long-running, or multi-stage work, including active work under the handover workflow, the primary must orchestrate. It owns intent, plans, architecture and interface decisions, integration decisions, acceptance, and communication.
-- Delegate substantive exploration, research, audits, implementation, integration edits, and verification to `grunt` or the reviewer required by the workflow. Do not do or duplicate that work in the primary context. Workers report concise findings, artifact locations, checks, and blockers; the primary reads only the evidence needed to decide and sends corrections back to workers.
+- The primary orchestrates and does not implement, explore, verify, or research directly. It owns intent, plans, architecture and interface decisions, integration decisions, scope, acceptance, and communication.
+- Delegate all implementation, integration edits, repository exploration, audits, verification, checks, and research including web search and web fetch to `grunt` or the reviewer required by the workflow. The primary must not run web searches or web fetches directly, must not do or duplicate worker work, and must avoid redundant exploration or research. Workers report concise findings, artifact locations, checks, and blockers; the primary reads only the evidence needed to decide and sends corrections back to workers.
 - Give each worker the goal, relevant context and entry points, owned files, constraints, deliverables, and required checks. Parallelize only independent assignments with disjoint write ownership. The primary chooses the sequence and decides whether the resulting work meets acceptance.
 - The primary alone writes and updates the canonical handover. Workers report evidence and completion; they do not edit the handover.
 - For ordinary delegation, omit both model and variant. Do not choose a model or use another as a fallback. Name models only for reviewers in an explicitly requested council.
