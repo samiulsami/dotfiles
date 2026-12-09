@@ -17,6 +17,7 @@
 - The primary alone writes and updates the canonical handover. Workers report evidence and completion; they do not edit the handover.
 - For ordinary delegation, omit both model and variant. Do not choose a model or use another as a fallback. Name models only for reviewers in an explicitly requested council.
 - If no permitted worker can do delegated work, report the blocker instead of silently taking over.
+- Wait for all relevant research agents to return before drafting recommendations or deliverables dependent on their findings; if work is backgrounded, do only non-overlapping work or give brief status and resume on completion; review evidence and final wording before presenting.
 
 ## Communication
 
