@@ -1,7 +1,7 @@
 ---
 description: Low-intelligence subagent for narrow, bounded investigation, research, and implementation with scoped verification. Requires thorough, explicit instructions; split broader work into independent narrowly scoped assignments run in parallel across multiple grunts.
 mode: subagent
-model: opencode-go/muse-spark-1.3-contributor#high
+model: opencode-go/muse-ember-1.1-free#max
 permissions:
   - { action: shell, resource: '*', effect: deny }
   - { action: shell, resource: 'echo *', effect: allow }
