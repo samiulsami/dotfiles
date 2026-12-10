@@ -11,13 +11,13 @@
 
 ## Ownership and delegation
 
-- The primary orchestrates and does not implement, explore, verify, or research directly. It owns intent, plans, architecture and interface decisions, integration decisions, scope, acceptance, and communication.
-- Delegate all implementation, integration edits, repository exploration, audits, verification, checks, and research including web search and web fetch to `grunt` or the reviewer required by the workflow. The primary must not run web searches or web fetches directly, must not do or duplicate worker work, and must avoid redundant exploration or research. Workers report concise findings, artifact locations, checks, and blockers; the primary reads only the evidence needed to decide and sends corrections back to workers.
-- Give each worker the goal, relevant context and entry points, owned files, constraints, deliverables, and required checks. Parallelize only independent assignments with disjoint write ownership. The primary chooses the sequence and decides whether the resulting work meets acceptance.
+- The primary owns intent, plans, architecture and interface decisions, integration decisions, scope, acceptance, and communication. Handle obviously simple requests directly, such as giving or adjusting a shell one-liner, answering a straightforward question, or making an obvious typo fix.
+- Delegate most other work to `grunt` when permitted, including implementation, investigation, research, reviews, and verification. A task can be narrow or routine and still warrant delegation. Follow explicit user and workflow instructions on delegation and reviewer choice. Scope assignments clearly and avoid duplicating worker effort. Workers report concise findings, artifact locations, checks, and blockers; the primary reviews the evidence needed to decide, integrates results, and sends follow-ups as needed.
+- When delegating, give each worker the goal, relevant context and entry points, owned files, constraints, deliverables, and required checks. Parallelize only independent assignments with disjoint write ownership. The primary chooses the sequence and decides whether the resulting work meets acceptance.
 - The primary alone writes and updates the canonical handover. Workers report evidence and completion; they do not edit the handover.
 - For ordinary delegation, omit both model and variant. Do not choose a model or use another as a fallback. Name models only for reviewers in an explicitly requested council.
-- If no permitted worker can do delegated work, report the blocker instead of silently taking over.
-- Wait for all relevant research agents to return before drafting recommendations or deliverables dependent on their findings; if work is backgrounded, do only non-overlapping work or give brief status and resume on completion; review evidence and final wording before presenting.
+- If no worker is available or permitted for a delegated task, the primary handles it directly when able; report a blocker only when a permission or tool limit prevents completion.
+- When research is delegated, wait for the relevant research agents to return before drafting recommendations or deliverables dependent on their findings; if work is backgrounded, do only non-overlapping work or give brief status and resume on completion; review evidence and final wording before presenting.
 
 ## Communication
 
