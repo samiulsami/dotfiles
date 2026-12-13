@@ -24,6 +24,7 @@ echo "[$(date '+%H:%M:%S')] ==> Creating configuration directories..."
 mkdir -p "$XDG_CONFIG_HOME"/{dunst,foot,opencode,tmux,fontconfig/conf.d,hypr,swayidle,wofi,waybar,environment.d} \
 	"$ZDOTDIR" \
 	"$XDG_CONFIG_HOME/tmux/plugins/" \
+	"$HOME/.claude/skills" \
 	"$HOME/random_projects" \
 	"$HOME/go"
 
@@ -74,6 +75,11 @@ ln -sf "$DOTFILES_DIR/opencode/cli.json" "$XDG_CONFIG_HOME/opencode/cli.json"
 ln -sf "$DOTFILES_DIR/opencode/opencode-notifier.json" "$XDG_CONFIG_HOME/opencode/opencode-notifier.json"
 ln -sfnT "$DOTFILES_DIR/opencode/agents" "$XDG_CONFIG_HOME/opencode/agents"
 ln -sfnT "$DOTFILES_DIR/opencode/skills" "$XDG_CONFIG_HOME/opencode/skills"
+ln -sf "$DOTFILES_DIR/claude/CLAUDE.md" "$HOME/.claude/CLAUDE.md"
+ln -sf "$DOTFILES_DIR/claude/settings.json" "$HOME/.claude/settings.json"
+ln -sf "$DOTFILES_DIR/claude/keybindings.json" "$HOME/.claude/keybindings.json"
+ln -sf "$DOTFILES_DIR/claude/notify.sh" "$HOME/.claude/notify.sh"
+ln -sfnT "$DOTFILES_DIR/claude/skills/handover" "$HOME/.claude/skills/handover"
 ln -sf "$DOTFILES_DIR/fontconfig/01-emoji.conf" "$XDG_CONFIG_HOME/fontconfig/conf.d/01-emoji.conf"
 
 echo "[$(date '+%H:%M:%S')] ==> Cloning zsh plugins..."

@@ -1,0 +1,265 @@
+{
+  "$schema": "https://json.schemastore.org/claude-code-settings.json",
+  "env": {
+    "DISABLE_AUTOUPDATER": "1"
+  },
+  "includeGitInstructions": false,
+  "permissions": {
+    "allow": [
+      "Read(~/**)",
+      "WebFetch",
+      "WebSearch",
+      "Bash(* --help)",
+      "Bash(tldr *)",
+      "Bash(man *)",
+      "Bash(help *)",
+      "Bash(jq *)",
+      "Bash(ls *)",
+      "Bash(fd *)",
+      "Bash(rg *)",
+      "Bash(grep *)",
+      "Bash(tree *)",
+      "Bash(which *)",
+      "Bash(whereis *)",
+      "Bash(pwd *)",
+      "Bash(df *)",
+      "Bash(stat *)",
+      "Bash(ps *)",
+      "Bash(file *)",
+      "Bash(pgrep *)",
+      "Bash(sort *)",
+      "Bash(uniq *)",
+      "Bash(wc *)",
+      "Bash(docker ps *)",
+      "Bash(docker images *)",
+      "Bash(docker logs *)",
+      "Bash(docker version *)",
+      "Bash(docker info *)",
+      "Bash(docker history *)",
+      "Bash(docker stats *)",
+      "Bash(top *)",
+      "Bash(jobs *)",
+      "Bash(whoami *)",
+      "Bash(groups *)",
+      "Bash(uname *)",
+      "Bash(uptime *)",
+      "Bash(date *)",
+      "Bash(npm list *)",
+      "Bash(npm info *)",
+      "Bash(pip list *)",
+      "Bash(pip show *)",
+      "Bash(cargo --version *)",
+      "Bash(go version *)",
+      "Bash(java -version *)",
+      "Bash(node --version *)",
+      "Bash(python --version *)"
+    ],
+    "deny": [
+      "Read(~/.ssh/**)",
+      "Read(~/.gnupg/**)",
+      "Read(~/.aws/**)",
+      "Read(~/.azure/**)",
+      "Read(~/.kube/**)",
+      "Read(~/.docker/**)",
+      "Read(~/.config/gcloud/**)",
+      "Read(~/.local/share/password-store/**)",
+      "Read(~/.password-store/**)",
+      "Read(~/.git-credentials)",
+      "Read(~/.netrc)",
+      "Read(~/.npmrc)",
+      "Read(~/.pypirc)",
+      "Read(~/.bash_history)",
+      "Read(~/.config/zsh/zsh_history)",
+      "Read(~/.zsh_history)",
+      "Read(~/.claude.json)",
+      "Read(~/.codex/auth.json)",
+      "Read(~/.config/aerc/accounts.conf)",
+      "Read(~/.config/gh/hosts.yml)",
+      "Read(~/.config/github-copilot/**)",
+      "Read(~/.config/google-chrome/**)",
+      "Read(~/.config/incus/**)",
+      "Read(~/.local/share/keyrings/**)",
+      "Read(~/.local/share/opencode/auth.json)",
+      "Read(//**/.env*)",
+      "Read(//**/*.pem)",
+      "Read(//**/*.key)",
+      "Read(//**/*.p12)",
+      "Read(//**/*.jks)",
+      "Read(//**/*credentials*)",
+      "Edit(~/.ssh/**)",
+      "Edit(~/.gnupg/**)",
+      "Edit(~/.aws/**)",
+      "Edit(~/.azure/**)",
+      "Edit(~/.kube/**)",
+      "Edit(~/.docker/**)",
+      "Edit(~/.config/gcloud/**)",
+      "Edit(~/.local/share/password-store/**)",
+      "Edit(~/.password-store/**)",
+      "Edit(~/.git-credentials)",
+      "Edit(~/.netrc)",
+      "Edit(~/.npmrc)",
+      "Edit(~/.pypirc)",
+      "Edit(~/.bash_history)",
+      "Edit(~/.config/zsh/zsh_history)",
+      "Edit(~/.zsh_history)",
+      "Edit(~/.claude.json)",
+      "Edit(~/.codex/auth.json)",
+      "Edit(~/.config/aerc/accounts.conf)",
+      "Edit(~/.config/gh/hosts.yml)",
+      "Edit(~/.config/github-copilot/**)",
+      "Edit(~/.config/google-chrome/**)",
+      "Edit(~/.config/incus/**)",
+      "Edit(~/.local/share/keyrings/**)",
+      "Edit(~/.local/share/opencode/auth.json)",
+      "Edit(//**/.env*)",
+      "Edit(//**/*.pem)",
+      "Edit(//**/*.key)",
+      "Edit(//**/*.p12)",
+      "Edit(//**/*.jks)",
+      "Edit(//**/*credentials*)",
+      "Edit(//**/.git)",
+      "Edit(//**/.git/**)",
+      "EnterWorktree",
+      "Bash(git *)",
+      "Bash(* git *)",
+      "Bash(*/git *)",
+      "Bash(*git-core*)",
+      "Bash(gh repo clone *)",
+      "Bash(gh pr checkout *)",
+      "Bash(rm *)",
+      "Bash(* rm *)",
+      "Bash(*/rm *)",
+      "Bash(rmdir *)",
+      "Bash(* rmdir *)",
+      "Bash(*/rmdir *)",
+      "Bash(mv *)",
+      "Bash(* mv *)",
+      "Bash(*/mv *)",
+      "Bash(unlink *)",
+      "Bash(* unlink *)",
+      "Bash(*/unlink *)",
+      "Bash(shred *)",
+      "Bash(* shred *)",
+      "Bash(*/shred *)",
+      "Bash(dd *)",
+      "Bash(* dd *)",
+      "Bash(*/dd *)",
+      "Bash(mkfs *)",
+      "Bash(* mkfs *)",
+      "Bash(*/mkfs *)",
+      "Bash(wipefs *)",
+      "Bash(* wipefs *)",
+      "Bash(*/wipefs *)",
+      "Bash(truncate *)",
+      "Bash(* truncate *)",
+      "Bash(*/truncate *)",
+      "Bash(mkswap *)",
+      "Bash(* mkswap *)",
+      "Bash(*/mkswap *)",
+      "Bash(fdisk *)",
+      "Bash(* fdisk *)",
+      "Bash(*/fdisk *)",
+      "Bash(parted *)",
+      "Bash(* parted *)",
+      "Bash(*/parted *)",
+      "Bash(sfdisk *)",
+      "Bash(* sfdisk *)",
+      "Bash(*/sfdisk *)",
+      "Bash(shutdown *)",
+      "Bash(* shutdown *)",
+      "Bash(*/shutdown *)",
+      "Bash(reboot *)",
+      "Bash(* reboot *)",
+      "Bash(*/reboot *)",
+      "Bash(poweroff *)",
+      "Bash(* poweroff *)",
+      "Bash(*/poweroff *)",
+      "Bash(halt *)",
+      "Bash(* halt *)",
+      "Bash(*/halt *)",
+      "Bash(sudo *)",
+      "Bash(* sudo *)",
+      "Bash(*/sudo *)",
+      "Bash(kubectl *)",
+      "Bash(* kubectl *)",
+      "Bash(*/kubectl *)",
+      "Bash(helm *)",
+      "Bash(* helm *)",
+      "Bash(*/helm *)",
+      "Bash(flux *)",
+      "Bash(* flux *)",
+      "Bash(*/flux *)",
+      "Bash(kustomize *)",
+      "Bash(* kustomize *)",
+      "Bash(*/kustomize *)",
+      "Bash(eval *)",
+      "Bash(*PRODUCTION*)",
+      "Bash(*PROD*)"
+    ],
+    "ask": [
+      "Bash(* -c * --help)",
+      "Bash(* -e * --help)",
+      "Bash(fd *-x *)",
+      "Bash(fd *-X *)",
+      "Bash(fd *--exec*)"
+    ],
+    "defaultMode": "acceptEdits"
+  },
+  "hooks": {
+    "Notification": [
+      {
+        "matcher": "permission_prompt|elicitation_dialog",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "~/.claude/notify.sh 'Needs permission'"
+          }
+        ]
+      }
+    ],
+    "PreToolUse": [
+      {
+        "matcher": "AskUserQuestion",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "~/.claude/notify.sh 'Has a question'"
+          }
+        ]
+      }
+    ],
+    "Stop": [
+      {
+        "hooks": [
+          {
+            "type": "command",
+            "command": "~/.claude/notify.sh 'Has finished'"
+          }
+        ]
+      }
+    ],
+    "StopFailure": [
+      {
+        "hooks": [
+          {
+            "type": "command",
+            "command": "~/.claude/notify.sh 'Encountered an error'"
+          }
+        ]
+      }
+    ],
+    "WorktreeCreate": [
+      {
+        "hooks": [
+          {
+            "type": "command",
+            "command": "echo 'Worktrees are disabled: Claude must never use Git' >&2; exit 1"
+          }
+        ]
+      }
+    ]
+  },
+  "theme": "dark",
+  "editorMode": "vim",
+  "switchModelsOnFlag": false
+}

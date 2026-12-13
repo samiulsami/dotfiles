@@ -1,0 +1,31 @@
+{
+	"$schema": "https://www.schemastore.org/claude-code-keybindings.json",
+	"$docs": "https://code.claude.com/docs/en/keybindings",
+	"bindings": [
+		{
+			"context": "Chat",
+			"bindings": {
+				"ctrl+x e": "chat:externalEditor",
+				"ctrl+x m": "chat:modelPicker",
+				"shift+enter": "chat:newline",
+				"ctrl+g": null
+			}
+		},
+		{
+			"context": "Task",
+			"bindings": {
+				"ctrl+x b": "task:background",
+				"ctrl+b": null
+			}
+		},
+		{
+			"context": "Scroll",
+			"bindings": {
+				"ctrl+e": "scroll:pageUp",
+				"ctrl+b": "scroll:pageDown",
+				"ctrl+g": "scroll:top",
+				"ctrl+alt+g": "scroll:bottom"
+			}
+		}
+	]
+}
