@@ -207,7 +207,7 @@
     ],
     "defaultMode": "auto"
   },
-  "model": "opus",
+  "model": "fable",
   "disableClaudeAiConnectors": true,
   "hooks": {
     "Notification": [
@@ -266,7 +266,7 @@
   "workflowKeywordTriggerEnabled": false,
   "modelSettings": {
     "claude-opus-5-5": {
-      "effortLevel": "high",
+      "effortLevel": "xhigh",
       "autoCompactWindow": 200000
     },
     "claude-fable-5-2": {
@@ -274,11 +274,16 @@
       "autoCompactWindow": 200000
     }
   },
+  "voice": {
+    "enabled": true,
+    "mode": "hold"
+  },
   "timeFormat": "24-hour",
   "theme": "dark",
-  "editorMode": "vim",
+  "editorMode": "normal",
   "autoCompactEnabled": true,
   "switchModelsOnFlag": false,
   "inputNeededNotifEnabled": true,
-  "agentPushNotifEnabled": true
+  "agentPushNotifEnabled": true,
+  "voiceEnabled": true
 }
