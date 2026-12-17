@@ -52,7 +52,6 @@
       "Bash(pip show *)",
       "Bash(cargo --version *)",
       "Bash(go version *)",
-      "Bash(java -version *)",
       "Bash(node --version *)",
       "Bash(python --version *)"
     ],

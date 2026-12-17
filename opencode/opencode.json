@@ -171,7 +171,6 @@
 			"pip show*": "allow",
 			"cargo --version*": "allow",
 			"go version*": "allow",
-			"java -version*": "allow",
 			"node --version*": "allow",
 			"python --version*": "allow",
 			"rm *": "deny",

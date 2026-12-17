@@ -8,7 +8,7 @@ gnome=(gdm gnome-shell gnome-control-center gnome-keyring gnome-shell-extension-
 system=(pipewire wireplumber pavucontrol bluez bluez-utils pass networkmanager brightnessctl tlp nvme-cli inetutils android-file-transfer)
 apps=(atop btop htop sysstat imv mpv obs-studio zathura zathura-pdf-mupdf)
 dev=(base-devel git b4 aerc patatt lei github-cli curl wget npm cmake gettext docker docker-buildx incus btrfs-progs kubectl helm terraform tree-sitter-cli aws-cli-v2 eksctl opencode ast-grep)
-lang=(go jdk-openjdk maven rustup rust-analyzer clang)
+lang=(go rustup rust-analyzer clang)
 lsp=(gopls bash-language-server yaml-language-server)
 linter=(golangci-lint shellcheck tflint)
 formatter=(gofumpt stylua shfmt)
@@ -24,13 +24,11 @@ cd /tmp/yay
 makepkg -si --noconfirm
 cd - && rm -rf /tmp/yay
 
-yay -Syu --noconfirm --needed --removemake --cleanafter google-chrome cloudflare-warp-bin kind-bin coursier kubecolor claude-code
+yay -Syu --noconfirm --needed --removemake --cleanafter google-chrome cloudflare-warp-bin kind-bin kubecolor claude-code
 #TODO: use the AUR for flux when fixed
 curl -s https://fluxcd.io/install.sh | sudo bash
 sudo warp-cli registration new
 sudo systemctl disable warp-svc.service
-coursier setup --env
-coursier install metals
 
 npm config set prefix "$HOME/.local"
 npm install --global @playwright/mcp@0.0.80

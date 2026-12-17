@@ -12,19 +12,6 @@ if [ -z "$XDG_CONFIG_HOME" ] || [ -z "$XDG_DATA_HOME" ]; then
 	exit 1
 fi
 
-# Java LSP (Eclipse JDTLS). ref: https://github.com/mfussenegger/nvim-jdtls
-echo "[$(date '+%H:%M:%S')] ==> Downloading Eclipse JDTLS..."
-download_eclipse_jdtls() {
-	rm -f "$XDG_DATA_HOME/tmp_jdtls.tar.gz"
-	wget --retry-connrefused --waitretry=1 --timeout=20 -t 3 \
-		https://www.eclipse.org/downloads/download.php?file=/jdtls/snapshots/jdt-language-server-latest.tar.gz -O "$XDG_DATA_HOME/tmp_jdtls.tar.gz"
-	rm -rf "$XDG_DATA_HOME/eclipse_jdtls"
-	mkdir -p "$XDG_DATA_HOME/eclipse_jdtls"
-	tar -xzf "$XDG_DATA_HOME/tmp_jdtls.tar.gz" -C "$XDG_DATA_HOME/eclipse_jdtls"
-	rm -f "$XDG_DATA_HOME/tmp_jdtls.tar.gz"
-}
-run_async "download Eclipse JDTLS" download_eclipse_jdtls
-
 # Go tools
 echo "[$(date '+%H:%M:%S')] ==> Installing Go tools..."
 run_async "install gopls" go install golang.org/x/tools/gopls@latest
