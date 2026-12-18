@@ -133,9 +133,10 @@ fi
 
 echo "[$(date '+%H:%M:%S')] ==> Configuring Sysstat (sar)..."
 if command -v sar >/dev/null 2>&1; then
-	sudo mkdir -p /etc/sysstat
-	sudo cp "$DOTFILES_DIR/sysstat/sysstat.conf" /etc/sysstat/sysstat
-	sudo cp "$DOTFILES_DIR/sysstat/sysstat-collect.timer" /etc/systemd/system/sysstat-collect.timer
+	# Arch's sysstat reads /etc/conf.d/sysstat, not /etc/sysstat/sysstat
+	sudo install -Dm 0644 "$DOTFILES_DIR/sysstat/sysstat.conf" /etc/conf.d/sysstat
+	sudo install -Dm 0644 "$DOTFILES_DIR/sysstat/sysstat-collect.timer" /etc/systemd/system/sysstat-collect.timer
+	sudo install -Dm 0644 "$DOTFILES_DIR/sysstat/sysstat-collect-quiet.conf" /etc/systemd/system/sysstat-collect.service.d/quiet.conf
 
 	sudo systemctl daemon-reload
 	sudo systemctl enable --now sysstat
