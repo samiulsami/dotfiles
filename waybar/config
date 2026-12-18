@@ -5,7 +5,7 @@
     // "output": ["HDMI-A-1"],
     "modules-left": ["hyprland/workspaces", "hyprland/submap"],
     "modules-center": ["tray"],
-    "modules-right": [ "custom/dunst", "cpu", "memory", "disk", "bluetooth", "network", "pulseaudio", "pulseaudio#microphone", "battery", "clock", "idle_inhibitor" ],
+    "modules-right": [ "custom/dunst", "cpu", "memory", "disk", "disk#hp", "bluetooth", "network", "pulseaudio", "pulseaudio#microphone", "battery", "clock", "idle_inhibitor" ],
 
     "hyprland/workspaces": {
         "format": "{name}",
@@ -98,6 +98,17 @@
         "format": "󰋊 {used}/{total}",
         "path": "/",
         "tooltip-format": "Disk usage",
+        "states": {
+            "warning": 80,
+            "critical": 95
+        }
+    },
+
+    "disk#hp": {
+        "interval": 60,
+        "format": "󰋊 {used}/{total}",
+        "path": "/home/sami/hp_ssd",
+        "tooltip-format": "HP 1TB disk usage (~/hp_ssd)",
         "states": {
             "warning": 80,
             "critical": 95
