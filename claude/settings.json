@@ -284,5 +284,6 @@
   "switchModelsOnFlag": false,
   "inputNeededNotifEnabled": true,
   "agentPushNotifEnabled": true,
-  "voiceEnabled": true
+  "voiceEnabled": true,
+  "statusLine": { "type": "command", "command": "~/.claude/statusline.sh", "refreshInterval": 60 }
 }

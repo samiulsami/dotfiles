@@ -51,3 +51,47 @@ command = 'k=$(printf %s "$KUBECONFIG"|tr -d "[:cntrl:]"); set -- $(printf %s "$
 when = 'test -f "$KUBECONFIG"'
 format = ' $output'
 unsafe_no_escape = true
+
+# Claude Code status line (~/.claude/statusline.sh)
+# Greys run from 240 (dark) to 255 (white); 144 is the soft yellow for countdowns.
+[profiles]
+claude-code = "$hostname$directory($git_branch$git_commit$git_state$git_metrics$git_status )$claude_model$claude_context${env_var.CLAUDE_5H}${env_var.CLAUDE_5H_RESET}${env_var.CLAUDE_7D}${env_var.CLAUDE_7D_RESET}"
+
+[claude_model]
+format = "[│](240) [$model](bold 255)( [$effort](250)) "
+
+[claude_context]
+format = "[│](240) [$gauge $input_tokens/200k]($style) "
+
+# Keep these colours in step with the usage bars in statusline.sh.
+[[claude_context.display]]
+threshold = 0
+style = "250"
+
+[[claude_context.display]]
+threshold = 25
+style = "228"
+
+[[claude_context.display]]
+threshold = 50
+style = "208"
+
+[[claude_context.display]]
+threshold = 75
+style = "202"
+
+[[claude_context.display]]
+threshold = 95
+style = "196"
+
+[env_var.CLAUDE_5H]
+format = "([│](240) [5h](244) [$env_value](250) )"
+
+[env_var.CLAUDE_5H_RESET]
+format = "([·](240) [$env_value](italic 144) )"
+
+[env_var.CLAUDE_7D]
+format = "([│](240) [7d](244) [$env_value](250) )"
+
+[env_var.CLAUDE_7D_RESET]
+format = "([·](240) [$env_value](italic 144) )"
