@@ -206,7 +206,7 @@
     ],
     "defaultMode": "auto"
   },
-  "model": "fable",
+  "model": "opus",
   "disableClaudeAiConnectors": true,
   "hooks": {
     "Notification": [
@@ -263,12 +263,21 @@
     ]
   },
   "workflowKeywordTriggerEnabled": false,
+  "statusLine": {
+    "type": "command",
+    "command": "~/.claude/statusline.sh",
+    "refreshInterval": 60
+  },
   "modelSettings": {
     "claude-opus-5-5": {
-      "effortLevel": "xhigh",
+      "effortLevel": "high",
       "autoCompactWindow": 200000
     },
     "claude-fable-5-2": {
+      "effortLevel": "high",
+      "autoCompactWindow": 200000
+    },
+    "claude-opus-5-6": {
       "effortLevel": "high",
       "autoCompactWindow": 200000
     }
@@ -284,6 +293,5 @@
   "switchModelsOnFlag": false,
   "inputNeededNotifEnabled": true,
   "agentPushNotifEnabled": true,
-  "voiceEnabled": true,
-  "statusLine": { "type": "command", "command": "~/.claude/statusline.sh", "refreshInterval": 60 }
+  "voiceEnabled": true
 }
