@@ -1,0 +1,133 @@
+{
+  "$schema": "https://json.schemastore.org/claude-code-settings.json",
+  "syncClaudeAiSkills": false,
+  "syncClaudeAiPlugins": false,
+  "env": {
+    "DISABLE_AUTOUPDATER": "1"
+  },
+  "includeGitInstructions": false,
+  "permissions": {
+    "allow": [
+      "Read(~/**)",
+      "WebFetch",
+      "WebSearch",
+      "Bash(tldr *)",
+      "Bash(man *)",
+      "Bash(help *)",
+      "Bash(jq *)",
+      "Bash(ls *)",
+      "Bash(fd *)",
+      "Bash(rg *)",
+      "Bash(grep *)",
+      "Bash(tree *)",
+      "Bash(which *)",
+      "Bash(whereis *)",
+      "Bash(pwd *)",
+      "Bash(df *)",
+      "Bash(stat *)",
+      "Bash(ps *)",
+      "Bash(file *)",
+      "Bash(pgrep *)",
+      "Bash(sort *)",
+      "Bash(uniq *)",
+      "Bash(wc *)",
+      "Bash(docker ps *)",
+      "Bash(docker images *)",
+      "Bash(docker logs *)",
+      "Bash(docker version *)",
+      "Bash(docker info *)",
+      "Bash(docker history *)",
+      "Bash(docker stats *)",
+      "Bash(top *)",
+      "Bash(jobs *)",
+      "Bash(whoami *)",
+      "Bash(groups *)",
+      "Bash(uname *)",
+      "Bash(uptime *)",
+      "Bash(date *)",
+      "Bash(npm list *)",
+      "Bash(npm info *)",
+      "Bash(pip list *)",
+      "Bash(pip show *)",
+      "Bash(cargo --version *)",
+      "Bash(go version *)",
+      "Bash(java -version *)"
+    ],
+    "defaultMode": "bypassPermissions"
+  },
+  "model": "claude-fable-5-2",
+  "disableClaudeAiConnectors": true,
+  "hooks": {
+    "Notification": [
+      {
+        "matcher": "permission_prompt|elicitation_dialog",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "~/.claude/notify.sh 'Needs permission'"
+          }
+        ]
+      }
+    ],
+    "PreToolUse": [
+      {
+        "matcher": "AskUserQuestion",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "~/.claude/notify.sh 'Has a question'"
+          }
+        ]
+      }
+    ],
+    "Stop": [
+      {
+        "hooks": [
+          {
+            "type": "command",
+            "command": "~/.claude/notify.sh 'Has finished'"
+          }
+        ]
+      }
+    ],
+    "StopFailure": [
+      {
+        "hooks": [
+          {
+            "type": "command",
+            "command": "~/.claude/notify.sh 'Encountered an error'"
+          }
+        ]
+      }
+    ]
+  },
+  "workflowKeywordTriggerEnabled": false,
+  "statusLine": {
+    "type": "command",
+    "command": "~/.claude/statusline.sh",
+    "refreshInterval": 60
+  },
+  "modelSettings": {
+    "claude-opus-5-5": {
+      "effortLevel": "high",
+      "autoCompactWindow": 200000
+    },
+    "claude-fable-5-2": {
+      "effortLevel": "medium",
+      "autoCompactWindow": 200000
+    }
+  },
+  "voice": {
+    "enabled": true,
+    "mode": "hold"
+  },
+  "timeFormat": "24-hour",
+  "skipDangerousModePermissionPrompt": true,
+  "theme": "dark",
+  "editorMode": "normal",
+  "autoCompactEnabled": true,
+  "switchModelsOnFlag": false,
+  "inputNeededNotifEnabled": true,
+  "agentPushNotifEnabled": true,
+  "voiceEnabled": true
+}
