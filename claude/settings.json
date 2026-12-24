@@ -1,5 +1,6 @@
 {
   "$schema": "https://json.schemastore.org/claude-code-settings.json",
+  "cleanupPeriodDays": 3650,
   "syncClaudeAiSkills": false,
   "syncClaudeAiPlugins": false,
   "env": {
@@ -267,6 +268,9 @@
     "type": "command",
     "command": "~/.claude/statusline.sh",
     "refreshInterval": 60
+  },
+  "enabledPlugins": {
+    "rust-analyzer-lsp@claude-plugins-official": true
   },
   "modelSettings": {
     "claude-opus-5-5": {
