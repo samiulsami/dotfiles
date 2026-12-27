@@ -5,7 +5,7 @@
     // "output": ["HDMI-A-1"],
     "modules-left": ["hyprland/workspaces", "hyprland/submap"],
     "modules-center": ["tray"],
-    "modules-right": [ "custom/dunst", "cpu", "memory", "disk", "disk#hp", "bluetooth", "network", "pulseaudio", "pulseaudio#microphone", "battery", "clock", "idle_inhibitor" ],
+    "modules-right": [ "custom/eh", "custom/dunst", "cpu", "memory", "disk", "disk#hp", "bluetooth", "network", "pulseaudio", "pulseaudio#microphone", "battery", "clock", "idle_inhibitor" ],
 
     "hyprland/workspaces": {
         "format": "{name}",
@@ -124,6 +124,12 @@
 
     "tray": {
         "spacing": 10
+    },
+
+    "custom/eh": {
+        "exec": "~/.local/bin/eh waybar",
+        "return-type": "json",
+        "restart-interval": 1
     },
 
     "custom/dunst": {

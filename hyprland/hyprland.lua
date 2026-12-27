@@ -147,6 +147,9 @@ hl.device({
     kb_options = "caps:none",
 })
 
+-- Dictation. It sets up its own key, so it also has to start after a reload.
+hl.exec_cmd("~/.local/bin/eh setup")
+
 -- Autostart
 hl.on("hyprland.start", function()
     hl.exec_cmd("hyprpaper")
