@@ -286,6 +286,13 @@
       "autoCompactWindow": 200000
     }
   },
+  "pluginConfigs": {
+    "cc-plugin-easel@builtin": {
+      "options": {
+        "autoCharts": false
+      }
+    }
+  },
   "voice": {
     "enabled": true,
     "mode": "hold"
@@ -295,7 +302,9 @@
   "editorMode": "normal",
   "autoCompactEnabled": true,
   "switchModelsOnFlag": false,
+  "fileCheckpointingEnabled": false,
   "inputNeededNotifEnabled": true,
   "agentPushNotifEnabled": true,
-  "voiceEnabled": true
+  "voiceEnabled": true,
+  "remoteControlAtStartup": true
 }
