@@ -122,6 +122,11 @@ hl.config({
         preserve_split = true,
     },
 
+    -- Don't let apps such as VM viewers turn off Hyprland's keybindings.
+    binds = {
+        disable_keybind_grabbing = true,
+    },
+
     -- Misc
     misc = {
         disable_hyprland_logo = true,
@@ -165,6 +170,11 @@ for _, event in ipairs({
 end
 
 -- Keybindings
+-- Keep Super itself from reaching apps, so a VM never sees a Windows key press.
+for _, key in ipairs({ "Super_L", "Super_R" }) do
+    hl.bind(key, hl.dsp.no_op(), { ignore_mods = true, submap_universal = true })
+end
+
 hl.bind("SHIFT + Escape", hl.dsp.send_shortcut({ mods = "SHIFT", key = "grave" }), { repeating = true })
 hl.bind("Delete", hl.dsp.send_shortcut({ mods = "", key = "Home" }), { repeating = true })
 hl.bind("Page_Up", hl.dsp.send_shortcut({ mods = "", key = "End" }), { repeating = true })
