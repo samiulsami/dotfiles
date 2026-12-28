@@ -67,6 +67,9 @@ printf "Public key copied. Add it to https://github.com/settings/ssh/new\n(Press
 read
 xdg-open https://github.com/settings/ssh/new
 ```
+Add the same key a second time there with key type `Signing Key`: `git/.gitconfig` signs every
+commit with `~/.ssh/id_ed25519.pub`, and GitHub then shows them as verified.
+
 rsa (legacy)
 ```bash
 EMAIL=$(git config user.email)
